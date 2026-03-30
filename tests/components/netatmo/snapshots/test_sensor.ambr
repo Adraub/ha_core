@@ -975,15 +975,13 @@
     'attributes': ReadOnlyDict({
       'attribution': 'Data provided by Netatmo',
       'friendly_name': 'Bedroom Reachability',
-      'latitude': 13.377726,
-      'longitude': 52.516263,
     }),
     'context': <ANY>,
     'entity_id': 'sensor.bedroom_reachability',
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
-    'state': 'False',
+    'state': 'unavailable',
   })
 # ---
 # name: test_entity[sensor.bedroom_temperature-entry]
@@ -1138,15 +1136,13 @@
     'attributes': ReadOnlyDict({
       'attribution': 'Data provided by Netatmo',
       'friendly_name': 'Bedroom Wi-Fi strength',
-      'latitude': 13.377726,
-      'longitude': 52.516263,
     }),
     'context': <ANY>,
     'entity_id': 'sensor.bedroom_wi_fi_strength',
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
-    'state': 'High',
+    'state': 'unavailable',
   })
 # ---
 # name: test_entity[sensor.bureau_modulate_battery-entry]
@@ -7308,7 +7304,7 @@
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
-    'state': '27',
+    'state': 'unavailable',
   })
 # ---
 # name: test_entity[sensor.villa_outdoor_humidity-entry]
@@ -7415,7 +7411,7 @@
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
-    'state': 'False',
+    'state': 'unavailable',
   })
 # ---
 # name: test_entity[sensor.villa_outdoor_rf_strength-entry]
@@ -7466,7 +7462,7 @@
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
-    'state': 'High',
+    'state': 'unavailable',
   })
 # ---
 # name: test_entity[sensor.villa_outdoor_temperature-entry]

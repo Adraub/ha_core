@@ -62,6 +62,8 @@ async def test_weather_sensor(
     prefix = "sensor.villa_outdoor_"
 
     assert hass.states.get(f"{prefix}temperature").state == "unavailable"
+    assert hass.states.get(f"{prefix}humidity").state == "unavailable"
+    assert hass.states.get(f"{prefix}battery").state == "unavailable"
 
 
 async def test_public_weather_sensor(
