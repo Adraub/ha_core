@@ -532,19 +532,23 @@ class NetatmoWeatherSensor(NetatmoWeatherModuleEntity, SensorEntity):
     @property
     def available(self) -> bool:
         """Return True if entity is available."""
-        return (
-            self.device.reachable
-            or getattr(self.device, self.entity_description.netatmo_name) is not None
-        )
+        return self.device.reachable is True
 
     @callback
     def async_update_callback(self) -> None:
         """Update the entity's state."""
+        if not self.device.reachable:
+            if self.available:
+                self._attr_available = False
+            return
+
         value = cast(
             StateType, getattr(self.device, self.entity_description.netatmo_name)
         )
         if value is not None:
             value = self.entity_description.value_fn(value)
+
+        self._attr_available = True
         self._attr_native_value = value
         self.async_write_ha_state()
 
